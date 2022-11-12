@@ -25,3 +25,6 @@ Detrás de Cypress se ejecuta un proceso Node que constantemente se comunica, si
 - El patrón “Page Object Model” no está recomendado por los desarrolladores de Cypress.Esto tiene que ver con la manera en que se usa la Sincronía/asincronía.
 - Solo se puede escribir usando JavaScript, lo que puede significar un problema para varios desarrolladores.
 - Cypress solo permite interactuar con un solo tab de la AUT. Dada su arquitectura y como Cypress corre en el navegador, sí existen formas de mitigar esta situación.
+- Presenta algunas irregularidades en cuanto al funcionamiento al interactuar con la aplicación, debido a que veces pasos hechos de forma manual no se comportan iguales a las que ocurren con los pasos automatizados.
+- Es complicado interactuar con variables que se procesan por debajo de la aplicación, que no están a la vista.
+- No tiene como para guardar un estado previo o un recorrido ya realizado, ya que se debe esperar que se ejecuten las pruebas previas para llegar un punto donde se quiere evaluar con detenimiento.
