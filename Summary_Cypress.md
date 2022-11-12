@@ -14,6 +14,8 @@ Detrás de Cypress se ejecuta un proceso Node que constantemente se comunica, si
 - Es un framework que incluye Mocha, Chai y Sinon se pueden realizar perfectamente pruebas unitarias.
 - Registra todas las acciones realizadas para poder hacer un mejor ‘debugging’ a los casos de prueba.
 - Documentación completa y con ejemplos en el sitio oficial.
+- Permite organizar con facilidad las pruebas, permitiendo desglosar las mismas por categorías y subcategorías.
+- Provee de una máquina virtual que permite que pueda ser ejecutado en cualquier entorno gráfico.
 
 ### Desventajas
 - Procesamiento asincrono que complica la deteccion de errores durante la automatizacion
