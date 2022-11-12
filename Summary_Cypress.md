@@ -12,9 +12,14 @@ Detrás de Cypress se ejecuta un proceso Node que constantemente se comunica, si
 - Se pueden ejecutar las pruebas en modo headless (sin UI) o viendo los pasos ser ejecutados en una interfaz de usuario.
 - Es un framework “todo en uno” que incluye librerías de aserciones, de mocks y pruebas e2e automáticas sin utilizar Selenium.
 - Es un framework que incluye Mocha, Chai y Sinon se pueden realizar perfectamente pruebas unitarias.
+- Registra todas las acciones realizadas para poder hacer un mejor ‘debugging’ a los casos de prueba.
+- Documentación completa y con ejemplos en el sitio oficial.
 
 ### Desventajas
 - Procesamiento asincrono que complica la deteccion de errores durante la automatizacion
 - Alta dependencia de capacidad de procesamiento y velocidad de carga de las ABP.
 - Alta dependencia a la estructura de la UI de la ABP (cambios pueden ocacionar falsos negativos).
 - Bajo soporte al lenguaje natural, decir su lectura depende mucho de las capacidades tecnicas de su lector.
+- El patrón “Page Object Model” no está recomendado por los desarrolladores de Cypress.Esto tiene que ver con la manera en que se usa la Sincronía/asincronía.
+- Solo se puede escribir usando JavaScript, lo que puede significar un problema para varios desarrolladores.
+- Cypress solo permite interactuar con un solo tab de la AUT. Dada su arquitectura y como Cypress corre en el navegador, sí existen formas de mitigar esta situación.
