@@ -4,7 +4,7 @@ Cypress es una herramienta Javascript de end-to-end testing. En otras palabras, 
 
 Detrás de Cypress se ejecuta un proceso Node que constantemente se comunica, sincroniza y ejecuta tareas, teniendo acceso tanto a la parte front como a la parte back de la aplicación y respondiendo a los eventos en tiempo real.
 
-![image](https://user-images.githubusercontent.com/111320185/201482091-ec12b839-d691-4b97-b16a-309353f7bba8.png)
+![2022-11-12_10h44_04](https://user-images.githubusercontent.com/111320185/201482107-fc490db6-c314-4aa3-88e3-c307b4416c55.png)
 
 ## Analisis de la Herramientas
 
