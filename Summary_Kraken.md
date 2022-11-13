@@ -14,6 +14,7 @@ WebdriverIO:  se puede ejecutar en el Protocolo WebDriver para pruebas cross-bro
 - Se muestran los pasos de ejecución y tiempos que demora cada paso, que pasos fueron exitosos y fallidos
 - Permite hacer pruebas con escenarios más completos o complejos donde se requiera de intercomunicación entre sistemas usando su mejora Signaling, lo cual evalúa aplicaciones intercomunicandose y ejecutándose en paralelo, permitiendo abstraer mensajes y eventos que no podrían ser percibidos con la aproximación de caja negra.
 - La configuración de las pruebas se hace en lenguaje natural BDD (Behavior-Driven Development), esto permite una mejor comprensión de las pruebas y la posibilidad de integrar el negocio con los equipos de desarrollo y QA, mejorando la calidad del software a desarrollar y entregar.
+- el código es fácil de implementar a través del patrón de funciones Given, When, Then que son reutilizables durante el desarrollo de nuevas pruebas.
 
 
 ### Desventajas
