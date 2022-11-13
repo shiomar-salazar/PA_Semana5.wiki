@@ -11,7 +11,7 @@ WebdriverIO:  se puede ejecutar en el Protocolo WebDriver para pruebas cross-bro
 
 ### Ventajas
 - escribir pruebas de la mano de personas no técnicas en un lenguaje natural
--
+- escribir pruebas con escenarios más completos o complejos donde se requiera la interacción de varios usuarios o dispositivos 
 -
 -
 
