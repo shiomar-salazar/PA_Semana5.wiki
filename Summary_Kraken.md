@@ -10,14 +10,14 @@ WebdriverIO:  se puede ejecutar en el Protocolo WebDriver para pruebas cross-bro
 ## Analisis de la Herramientas
 
 ### Ventajas
-- escribir pruebas de la mano de personas no técnicas en un lenguaje natural
-- escribir pruebas con escenarios más completos o complejos donde se requiera la interacción de varios usuarios o dispositivos 
-- ejecutar pruebas en paralelo
-- reportes de pruebas, donde se pueden revisar capturas de cada paso de la prueba.
+- Funciona como caja negra, lo que permite probar aplicaciones con únicamente la URL sin tener que preocuparse por el código de esta.
+- Ejecutar pruebas en paralelo
+- Permite hacer pruebas con escenarios más completos o complejos donde se requiera de intercomunicación entre sistemas usando su mejora Signaling, lo cual evalúa aplicaciones intercomunicandose y ejecutándose en paralelo, permitiendo abstraer mensajes y eventos que no podrían ser percibidos con la aproximación de caja negra.
+- La configuración de las pruebas se hace en lenguaje natural BDD (Behavior-Driven Development), esto permite una mejor comprensión de las pruebas y la posibilidad de integrar el negocio con los equipos de desarrollo y QA, mejorando la calidad del software a desarrollar y entregar.
 
 
 ### Desventajas
--
--
+- Kraken opera en una modalidad de caja negra, no conoce las particularidades de cada aplicación. Por ende, las funcionalidades se limitan a lo que podría hacer un usuario común sobre el browser y la aplicación por medio de la interfaz gráfica.
+- Los reportes si bien generan snapshops de ciertos eventos que se han configurado, estos a veces no son tan claros vs lo que se pretendía evaluar,
 -
 -
