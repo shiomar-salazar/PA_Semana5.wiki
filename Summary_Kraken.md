@@ -18,6 +18,4 @@ WebdriverIO:  se puede ejecutar en el Protocolo WebDriver para pruebas cross-bro
 
 ### Desventajas
 - Kraken opera en una modalidad de caja negra, no conoce las particularidades de cada aplicación. Por ende, las funcionalidades se limitan a lo que podría hacer un usuario común sobre el browser y la aplicación por medio de la interfaz gráfica.
-- Los reportes si bien generan snapshops de ciertos eventos que se han configurado, estos a veces no son tan claros vs lo que se pretendía evaluar,
--
--
+- Los reportes si bien generan snapshops de ciertos eventos que se han configurado, estos a veces no son tan claros vs lo que se pretendía evaluar
