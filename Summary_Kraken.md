@@ -11,7 +11,7 @@ WebdriverIO:  se puede ejecutar en el Protocolo WebDriver para pruebas cross-bro
 
 ### Ventajas
 - Funciona como caja negra, lo que permite probar aplicaciones con únicamente la URL sin tener que preocuparse por el código de esta.
-- Ejecutar pruebas en paralelo
+- Se muestran los pasos de ejecución y tiempos que demora cada paso, que pasos fueron exitosos y fallidos
 - Permite hacer pruebas con escenarios más completos o complejos donde se requiera de intercomunicación entre sistemas usando su mejora Signaling, lo cual evalúa aplicaciones intercomunicandose y ejecutándose en paralelo, permitiendo abstraer mensajes y eventos que no podrían ser percibidos con la aproximación de caja negra.
 - La configuración de las pruebas se hace en lenguaje natural BDD (Behavior-Driven Development), esto permite una mejor comprensión de las pruebas y la posibilidad de integrar el negocio con los equipos de desarrollo y QA, mejorando la calidad del software a desarrollar y entregar.
 
