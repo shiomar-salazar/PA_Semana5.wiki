@@ -6,10 +6,10 @@ BackstopJS automatiza las pruebas de regresión visual de su interfaz de usuario
 
 ### Caracteristicas de Backstop
 Interfaz de usuario de informes en el navegador con:
-- configuración de diseño para impresión y pantalla
-- filtrado de visualización de escenarios
-- referencia, prueba, inspector visual de diferencias
-- aprobar una prueba
+- Configuración de diseño para impresión y pantalla
+- Filtrado de visualización de escenarios
+- Referencia, prueba, inspector visual de diferencias
+- Aprobar una prueba
 - Representación integrada de Docker: para eliminar las travesuras de representación multiplataforma
 - Informes CLI
 - Pruebas de renderizado con Chrome Headless
