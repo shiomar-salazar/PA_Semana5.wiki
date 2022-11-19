@@ -1,5 +1,10 @@
 # ResembleJS
 ## Detalles de la Herramienta
+Resemble.js es una herramienta que permite realizar análisis visual sobre imágenes haciendo uso de JavaScript y HTML. Esta se distribuye como una librería de Node.js, permite extraer información sobre una imagen y también realizar comparaciones entre imágenes.
+
+Se puede usar Resemble.js para cualquier requisito de análisis y comparación de imágenes que pueda tener en el navegador. Sin embargo, ha sido diseñado y creado para su uso con la biblioteca de regresión visual PhantomCSS con tecnología PhantomJS. PhantomCSS debe poder ignorar el antialiasing, ya que esto causaría diferencias entre las capturas de pantalla derivadas de diferentes máquinas.
+
+![2022-11-19_11h29_00](https://user-images.githubusercontent.com/111320185/202863801-3461bf31-3426-4a4a-aa7c-17714608d2de.png)
 
 ## Analisis de la Herramientas
 
