@@ -37,11 +37,6 @@
       <td>Si bien todos estamos ocupados se requiere tener mas espacios de comunicacion y seguimiento</td>
       <td>dedicar tiempo a resolver dudas y hacer seguimiento entre todos a los entregables</td>
    </tr>
- <tr>
-      <td>Estar màs al tanto de los mensajes de Slack</td>
-      <td>Se requiere estar mas atento a los mensajes dee Slack, no solo del equipo sino de la materia</td>
-      <td>Dedicar tiempo a revisar los mensajes de los compañeros de equipo y de clase, para ayudar y prevenir errores</td>
-   </tr>
   </tbody>
 </table>
 
@@ -76,6 +71,11 @@
       <td>Asegurar que el codigo que subimos al repositorio cumpla con un ambiente unificado entre todos los del grupo</td>
       <td>Debemos alinear los ambientes de ejecucion</td>
       <td>Asegurarnos de que todos contamos con el mismo ambiente de ejecucion para reproducir los casos de pruebas</td>
+   </tr>
+   <tr>
+      <td>Estar màs al tanto de los mensajes de Slack</td>
+      <td>Se requiere estar mas atento a los mensajes dee Slack, no solo del equipo sino de la materia</td>
+      <td>Dedicar tiempo a revisar los mensajes de los compañeros de equipo y de clase, para ayudar y prevenir errores</td>
    </tr>
   </tbody>
 </table>
