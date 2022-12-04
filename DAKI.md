@@ -32,6 +32,11 @@
       <td>Se dificulta la implementacion de pruebas dado que los ambientes no coinciden</td>
       <td>dedicar tiempo a tutoriales y consultar con Tutores</td>
    </tr>
+   <tr>
+      <td>Mejorar la comunicacion en el equipo</td>
+      <td>Si bien todos estamos ocupados se requiere tener mas espacios de comunicacion y seguimiento</td>
+      <td>dedicar tiempo a resolver dudas y hacer seguimiento entre todos a los entregables</td>
+   </tr>
   </tbody>
 </table>
 
@@ -61,6 +66,11 @@
       <td>Apoyarnos en la coordinacion y entregables</td>
       <td>Quedan cosas pendientes por coordinar</td>
       <td>Asegurarnos de que el equipo tiene todo claro y si se atrasa apoyarlos en el entregable</td>
+   </tr>
+   <tr>
+      <td>Asegurar que el codigo que subimos al repositorio cumpla con un ambiente unificado entre todos los del grupo</td>
+      <td>Debemos alinear los ambientes de ejecucion</td>
+      <td>Asegurarnos de que todos contamos con el mismo ambiente de ejecucion para reproducir los casos de pruebas</td>
    </tr>
   </tbody>
 </table>
