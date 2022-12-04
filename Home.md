@@ -16,3 +16,5 @@ Wiki del Equipo #7 de la Materia de la Pruebas Automatizadas de la Maestria MISO
 - [Herramienta Cypress](Summary_Cypress)
 - [Herramienta Resemble JS](Summary_Resemble)
 - [Herramienta Backstop JS](Summary_Backstop)
+### DAKI Grupo
+- [Retrospectiva Daki]
