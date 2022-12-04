@@ -10,7 +10,7 @@ Wiki del Equipo #7 de la Materia de la Pruebas Automatizadas de la Maestria MISO
 - [Semana 5](Semana_5)
 - [Semana 6](Semana_6)
 - [Semana 7](Semana_7)
-- [Video Semana 8]()
+- [Video Semana 8](https://youtu.be/Cb0AChV5yTk)
 ### Analisis de Herramientas Utilizadas
 - [Herramienta Kraken](Summary_Kraken)
 - [Herramienta Cypress](Summary_Cypress)
